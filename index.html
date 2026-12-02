@@ -1,57 +1,692 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Professional portfolio of Ryan Deo Anantyo — Head of Software Solution, software engineering and financial technology professional.">
-<meta name="theme-color" content="#101827">
-<title>Ryan Deo Anantyo | Professional Portfolio</title>
-<style>
-:root{--bg:#0b1220;--panel:#111c2e;--panel2:#16243a;--text:#edf3fb;--muted:#a7b5c9;--accent:#6ee7d2;--line:rgba(255,255,255,.1);--max:1120px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}
-.hero{padding:105px 0 90px;display:grid;grid-template-columns:1.4fr .6fr;gap:50px;align-items:center;min-height:580px;background:radial-gradient(ellipse at 82% 38%,rgba(110,231,210,.12),transparent 34%)}
-.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.05;letter-spacing:-.055em;margin:18px 0}.hero h1 em{font-style:normal;color:var(--accent)}.lead{font-size:18px;color:var(--muted);max-width:680px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;font-weight:750;font-size:14px;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--accent);color:#08201d;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}.profile-card{border:1px solid var(--line);background:linear-gradient(145deg,#1a2b40,#101a2b);border-radius:22px;padding:30px;text-align:center;box-shadow:0 25px 70px rgba(0,0,0,.25)}.avatar{width:150px;height:150px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#6ee7d2,#4c78a8);color:#08201d;font-size:46px;font-weight:850;letter-spacing:-.06em;border:6px solid rgba(255,255,255,.1)}.profile-card h2{font-size:20px;margin:0}.profile-card p{color:var(--muted);font-size:14px;margin:6px 0}.status{display:inline-block;margin-top:16px;color:var(--accent);font-size:12px;font-weight:700}
-section{padding:82px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:35px}.section-head .eyebrow{margin-bottom:8px}.section-head h2{font-size:clamp(30px,4vw,42px);line-height:1.15;letter-spacing:-.04em;margin:0}.section-head p{color:var(--muted);max-width:680px;margin:12px 0 0}
-.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px}.about-copy{color:var(--muted);font-size:17px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}.stat strong{display:block;color:var(--accent);font-size:27px}.stat span{font-size:13px;color:var(--muted)}
-.timeline{position:relative;margin-left:8px}.timeline:before{content:"";position:absolute;left:8px;top:7px;bottom:8px;width:1px;background:var(--line)}.job{position:relative;padding:0 0 30px 38px}.job:before{content:"";position:absolute;left:3px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(110,231,210,.1)}.job h3{margin:0;font-size:18px}.job .company{color:var(--accent);font-weight:650}.job .date{font-size:13px;color:var(--muted)}.job p{margin:7px 0 0;color:var(--muted);font-size:14px;max-width:760px}
-.skills{display:flex;flex-wrap:wrap;gap:10px}.chip{padding:9px 14px;background:var(--panel);border:1px solid var(--line);border-radius:999px;color:#d7e2ef;font-size:13px}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}.info-card h3{margin:0 0 8px}.info-card p{color:var(--muted);margin:0;font-size:14px}.info-card .meta{color:var(--accent);font-size:13px;margin-top:9px}
-.contact{background:linear-gradient(130deg,rgba(110,231,210,.1),rgba(22,36,58,.4));border:1px solid var(--line);border-radius:22px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact h2{font-size:32px;line-height:1.15;margin:0 0 8px}.contact p{color:var(--muted);margin:0}
-footer{padding:28px 0;color:var(--muted);font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:760px){.navlinks{gap:12px;font-size:12px}.hero{grid-template-columns:1fr;padding:70px 0;gap:35px}.profile-card{max-width:360px}.about-grid,.two-col{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}section{padding:65px 0}}
-@media(max-width:480px){.wrap{width:min(var(--max),calc(100% - 30px))}.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}.hero h1{font-size:43px}.stats{gap:8px}.stat{padding:16px}}
-</style>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="description" content="Professional portfolio of Ryan Deo Anantyo — Head of Software Solution, software engineering and financial technology professional.">
+ <meta name="theme-color" content="#101827">
+ <title>Ryan Deo Anantyo | Professional Portfolio</title>
+ <style>
+  :root {
+    --bg: #0b1220;
+    --panel: #111c2e;
+    --panel2: #16243a;
+    --text: #edf3fb;
+    --muted: #a7b5c9;
+    --accent: #6ee7d2;
+    --line: rgba(255, 255, 255, .1);
+    --max: 1120px
+  }
+
+  * {
+    box-sizing: border-box
+  }
+
+  html {
+    scroll-behavior: smooth
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none
+  }
+
+  .wrap {
+    width: min(var(--max), calc(100% - 44px));
+    margin: auto
+  }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(11, 18, 32, .86);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--line)
+  }
+
+  nav {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+  }
+
+  .brand {
+    font-weight: 800;
+    letter-spacing: .02em
+  }
+
+  .brand span {
+    color: var(--accent)
+  }
+
+  .navlinks {
+    display: flex;
+    gap: 25px;
+    color: var(--muted);
+    font-size: 14px
+  }
+
+  .navlinks a:hover {
+    color: var(--accent)
+  }
+
+  .hero {
+    padding: 105px 0 90px;
+    display: grid;
+    grid-template-columns: 1.4fr .6fr;
+    gap: 50px;
+    align-items: center;
+    min-height: 580px;
+    background: radial-gradient(ellipse at 82% 38%, rgba(110, 231, 210, .12), transparent 34%)
+  }
+
+  .eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .18em;
+    text-transform: uppercase
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.05;
+    letter-spacing: -.055em;
+    margin: 18px 0
+  }
+
+  .hero h1 em {
+    font-style: normal;
+    color: var(--accent)
+  }
+
+  .lead {
+    font-size: 18px;
+    color: var(--muted);
+    max-width: 680px
+  }
+
+  .actions {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+    margin-top: 30px
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 19px;
+    border-radius: 9px;
+    font-weight: 750;
+    font-size: 14px;
+    border: 1px solid var(--line);
+    transition: .2s
+  }
+
+  .btn.primary {
+    background: var(--accent);
+    color: #08201d;
+    border-color: var(--accent)
+  }
+
+  .btn:hover {
+    transform: translateY(-2px)
+  }
+
+  .profile-card {
+    border: 1px solid var(--line);
+    background: linear-gradient(145deg, #1a2b40, #101a2b);
+    border-radius: 22px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, .25)
+  }
+
+  .avatar {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 22px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #6ee7d2, #4c78a8);
+    color: #08201d;
+    font-size: 46px;
+    font-weight: 850;
+    letter-spacing: -.06em;
+    border: 6px solid rgba(255, 255, 255, .1)
+  }
+
+  .profile-card h2 {
+    font-size: 20px;
+    margin: 0
+  }
+
+  .profile-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 6px 0
+  }
+
+  .status {
+    display: inline-block;
+    margin-top: 16px;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700
+  }
+
+  section {
+    padding: 82px 0;
+    border-top: 1px solid var(--line)
+  }
+
+  .section-head {
+    margin-bottom: 35px
+  }
+
+  .section-head .eyebrow {
+    margin-bottom: 8px
+  }
+
+  .section-head h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+    margin: 0
+  }
+
+  .section-head p {
+    color: var(--muted);
+    max-width: 680px;
+    margin: 12px 0 0
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 45px
+  }
+
+  .about-copy {
+    color: var(--muted);
+    font-size: 17px
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px
+  }
+
+  .stat {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px
+  }
+
+  .stat strong {
+    display: block;
+    color: var(--accent);
+    font-size: 27px
+  }
+
+  .stat span {
+    font-size: 13px;
+    color: var(--muted)
+  }
+
+  .timeline {
+    position: relative;
+    margin-left: 8px
+  }
+
+  .timeline:before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 7px;
+    bottom: 8px;
+    width: 1px;
+    background: var(--line)
+  }
+
+  .job {
+    position: relative;
+    padding: 0 0 30px 38px
+  }
+
+  .job:before {
+    content: "";
+    position: absolute;
+    left: 3px;
+    top: 8px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px rgba(110, 231, 210, .1)
+  }
+
+  .job h3 {
+    margin: 0;
+    font-size: 18px
+  }
+
+  .job .company {
+    color: var(--accent);
+    font-weight: 650
+  }
+
+  .job .date {
+    font-size: 13px;
+    color: var(--muted)
+  }
+
+  .job p {
+    margin: 7px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 760px
+  }
+
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px
+  }
+
+  .chip {
+    padding: 9px 14px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: #d7e2ef;
+    font-size: 13px
+  }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px
+  }
+
+  .info-card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 24px
+  }
+
+  .info-card h3 {
+    margin: 0 0 8px
+  }
+
+  .info-card p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 14px
+  }
+
+  .info-card .meta {
+    color: var(--accent);
+    font-size: 13px;
+    margin-top: 9px
+  }
+
+  .contact {
+    background: linear-gradient(130deg, rgba(110, 231, 210, .1), rgba(22, 36, 58, .4));
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 38px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px
+  }
+
+  .contact h2 {
+    font-size: 32px;
+    line-height: 1.15;
+    margin: 0 0 8px
+  }
+
+  .contact p {
+    color: var(--muted);
+    margin: 0
+  }
+
+  footer {
+    padding: 28px 0;
+    color: var(--muted);
+    font-size: 13px
+  }
+
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap
+  }
+
+  @media(max-width:760px) {
+    .navlinks {
+      gap: 12px;
+      font-size: 12px
+    }
+
+    .hero {
+      grid-template-columns: 1fr;
+      padding: 70px 0;
+      gap: 35px
+    }
+
+    .profile-card {
+      max-width: 360px
+    }
+
+    .about-grid,
+    .two-col {
+      grid-template-columns: 1fr
+    }
+
+    .contact {
+      align-items: flex-start;
+      flex-direction: column
+    }
+
+    section {
+      padding: 65px 0
+    }
+  }
+
+  @media(max-width:480px) {
+    .wrap {
+      width: min(var(--max), calc(100% - 30px))
+    }
+
+    .navlinks a:nth-child(2),
+    .navlinks a:nth-child(3) {
+      display: none
+    }
+
+    .hero h1 {
+      font-size: 43px
+    }
+
+    .stats {
+      gap: 8px
+    }
+
+    .stat {
+      padding: 16px
+    }
+  }
+ </style>
 </head>
 <body>
-<header><nav class="wrap"><a class="brand" href="#home">RYAN<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav></header>
+<header>
+ <nav class="wrap">
+  <a class="brand" href="#home">RYAN <span>.</span>
+  </a>
+  <div class="navlinks">
+   <a href="#about">About</a>
+   <a href="#experience">Experience</a>
+   <a href="#skills">Skills</a>
+   <a href="#education">Education</a>
+   <a href="#repositories">Repositories</a>
+   <a href="#contact">Contact</a>
+  </div>
+ </nav>
+</header>
 <main>
-<section class="hero wrap" id="home">
- <div><div class="eyebrow">Professional Portfolio · Indonesia</div><h1>Ryan Deo<br><em>Anantyo.</em></h1><p class="lead">Head of Software Solution with experience across financial services, banking technology, software engineering, and digital solution delivery.</p><div class="actions"><a class="btn primary" href="mailto:deoanantyo@gmail.com">Get in touch ↗</a><a class="btn" href="https://www.linkedin.com/in/ryan-deoanantyo-75109a146/" target="_blank" rel="noopener">View LinkedIn ↗</a></div></div>
- <aside class="profile-card"><div class="avatar" aria-label="Ryan initials">RA</div><h2>Ryan Deo Anantyo</h2><p>Head of Software Solution</p><p>Tangerang Selatan, Indonesia</p><span class="status">● Open to professional connections</span></aside>
-</section>
-<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">01 / About</div><h2>Connecting technology<br>with business needs.</h2></div><div class="about-grid"><div class="about-copy"><p>I have around seven years of experience in the financial industry, especially in IT environments. My business knowledge includes banking channels, branches, payment gateways, and business processes such as balance inquiry, transfers, debit, and credit transactions.</p><p>My technical background covers application design patterns, software development methodologies such as Waterfall, Scrum, and XP, and software delivery stages from development through SIT, UAT, and production. I also bring hands-on software engineering experience across backend and frontend development.</p></div><div class="stats"><div class="stat"><strong>7+</strong><span>Years in financial IT</span></div><div class="stat"><strong>10</strong><span>Career experiences listed</span></div><div class="stat"><strong>Full-cycle</strong><span>Software delivery lifecycle</span></div><div class="stat"><strong>Banking</strong><span>Financial technology domain</span></div></div></div></div></section>
-<section id="experience"><div class="wrap"><div class="section-head"><div class="eyebrow">02 / Career</div><h2>Professional experience.</h2><p>Experience spanning software leadership, backend and full-stack engineering, technical documentation, and IT systems.</p></div><div class="timeline">
-<div class="job"><h3>Head of Software Solution</h3><div class="company">Bina Nusantara IT Division</div><div class="date">April 2025 – Present · Jakarta</div></div>
-<div class="job"><h3>Head of Department</h3><div class="company">PT. Infosys Solusi Terpadu</div><div class="date">July 2023 – May 2025 · Jakarta</div></div>
-<div class="job"><h3>Back End Developer</h3><div class="company">BTPN Syariah</div><div class="date">March 2022 – February 2023 · South Jakarta</div><p>Developed the Tema system for managing employee access approvals, including new members, resignations, promotions, and mutations. Technology: Java Spring Boot, MySQL, and Scrum.</p></div>
-<div class="job"><h3>Senior Supervisor Developer</h3><div class="company">Generali</div><div class="date">June 2020 – February 2022 · Indonesia</div><p>Developed the iPension module for managing pension insurance issued through a web-based agency system. Technology: JSP, Java Spring Boot, and MySQL.</p></div>
-<div class="job"><h3>Full Stack Engineer</h3><div class="company">Manulife</div><div class="date">December 2019 – March 2020 · Jakarta</div><p>Worked on the EPOS application for customer insurance proposals and applications. Frontend: AngularJS. Backend: Java Spring Boot, Swagger, Oracle, and MongoDB.</p></div>
-<div class="job"><h3>Back End Developer</h3><div class="company">Wirecard</div><div class="date">July 2019 – October 2019 · Jakarta</div><p>Developed backend services for an internal web-based documentation system with role-based document access.</p></div>
-<div class="job"><h3>Technical Writer</h3><div class="company">Wirecard</div><div class="date">January 2018 – June 2019 · Greater Jakarta</div><p>Prepared technical product documentation covering architecture, technologies, database structures, and screen navigation.</p></div>
-<div class="job"><h3>Substitute Teacher</h3><div class="company">Sekolah Tinggi Ilmu Kesehatan Indonesia Maju</div><div class="date">June 2017 – December 2018 · Jakarta</div><p>Taught basic web application design using PHP for information systems courses.</p></div>
-<div class="job"><h3>Assistant Manager</h3><div class="company">PT Mitra Transaksi Indonesia</div><div class="date">October 2017 – November 2017 · Greater Jakarta</div><p>Managed software supporting EDC machine sales and maintenance operations, including KPI management.</p></div>
-<div class="job"><h3>IT System Developer</h3><div class="company">PT Bank Sinarmas</div><div class="date">August 2016 – August 2017 · Jakarta</div><p>Developed backend systems connecting banking channels such as ATM, teller, internet banking, and mobile banking to billers or core banking systems.</p></div>
-<div class="job"><h3>Intern</h3><div class="company">PT Djarum</div><div class="date">March 2015 – February 2016</div><p>Worked on HRIS applications: E-Manpower Planning for employee needs and E-Premium for employee premium management.</p></div>
-<div class="job"><h3>Contract Trainer</h3><div class="company">Kumon</div><div class="date">August 2014 – November 2014 · Jakarta</div><p>Taught English courses for elementary-level students.</p></div>
-</div></div></section>
-<section id="skills"><div class="wrap"><div class="section-head"><div class="eyebrow">03 / Expertise</div><h2>Skills & capabilities.</h2><p>A blend of financial domain knowledge, software engineering, and delivery practices.</p></div><div class="skills">
-<span class="chip">Software Solution</span><span class="chip">Software Engineering</span><span class="chip">Backend Development</span><span class="chip">Frontend Development</span><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">AngularJS</span><span class="chip">JSP</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Oracle</span><span class="chip">MongoDB</span><span class="chip">Swagger</span><span class="chip">Banking Systems</span><span class="chip">Payment Gateway</span><span class="chip">SDLC</span><span class="chip">Scrum</span><span class="chip">Waterfall</span><span class="chip">Technical Documentation</span><span class="chip">System Design</span>
-</div></div></section>
-<section id="education"><div class="wrap"><div class="section-head"><div class="eyebrow">04 / Education</div><h2>Education & certification.</h2></div><div class="two-col"><article class="info-card"><h3>Bachelor of Technology – Information Technology</h3><p>Universitas Bina Nusantara (BINUS University)</p><div class="meta">2012 – 2016</div></article><article class="info-card"><h3>EF SET English Certificate</h3><p>EF English First</p><div class="meta">Issued November 2022</div></article></div></div></section>
-<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">05 / Contact</div><h2>Let's connect.</h2><p>Have a project, opportunity, or idea to discuss? Feel free to reach out.</p></div><div class="actions"><a class="btn primary" href="mailto:deoanantyo@gmail.com">Email Ryan ↗</a><a class="btn" href="https://www.linkedin.com/in/ryan-deoanantyo-75109a146/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></div></section>
+ <section class="hero wrap" id="home">
+  <div>
+   <div class="eyebrow">Professional Portfolio · Indonesia</div>
+   <h1>Ryan Deo <br>
+    <em>Anantyo.</em>
+   </h1>
+   <p class="lead">Head of Software Solution with experience across financial services, banking technology, software engineering, and digital solution delivery.</p>
+   <div class="actions">
+    <a class="btn primary" href="mailto:deoanantyo@gmail.com">Get in touch ↗</a>
+    <a class="btn" href="https://www.linkedin.com/in/ryan-deoanantyo-75109a146/" target="_blank" rel="noopener">View LinkedIn ↗</a>
+   </div>
+  </div>
+  <aside class="profile-card">
+   <div class="avatar" aria-label="Ryan initials">RA</div>
+   <h2>Ryan Deo Anantyo</h2>
+   <p>Head of Software Solution</p>
+   <p>Tangerang Selatan, Indonesia</p>
+   <span class="status">● Open to professional connections</span>
+  </aside>
+ </section>
+ <section id="about">
+  <div class="wrap">
+   <div class="section-head">
+    <div class="eyebrow">01 / About</div>
+    <h2>Connecting technology <br>with business needs. </h2>
+   </div>
+   <div class="about-grid">
+    <div class="about-copy">
+     <p>I have around seven years of experience in the financial industry, especially in IT environments. My business knowledge includes banking channels, branches, payment gateways, and business processes such as balance inquiry, transfers, debit, and credit transactions.</p>
+     <p>My technical background covers application design patterns, software development methodologies such as Waterfall, Scrum, and XP, and software delivery stages from development through SIT, UAT, and production. I also bring hands-on software engineering experience across backend and frontend development.</p>
+    </div>
+    <div class="stats">
+     <div class="stat">
+      <strong>7+</strong>
+      <span>Years in financial IT</span>
+     </div>
+     <div class="stat">
+      <strong>10</strong>
+      <span>Career experiences listed</span>
+     </div>
+     <div class="stat">
+      <strong>Full-cycle</strong>
+      <span>Software delivery lifecycle</span>
+     </div>
+     <div class="stat">
+      <strong>Banking</strong>
+      <span>Financial technology domain</span>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section id="experience">
+  <div class="wrap">
+   <div class="section-head">
+    <div class="eyebrow">02 / Career</div>
+    <h2>Professional experience.</h2>
+    <p>Experience spanning software leadership, backend and full-stack engineering, technical documentation, and IT systems.</p>
+   </div>
+   <div class="timeline">
+    <div class="job">
+     <h3>Head of Software Solution</h3>
+     <div class="company">Bina Nusantara IT Division</div>
+     <div class="date">April 2025 – Oct 2026 · Jakarta</div>
+    </div>
+    <div class="job">
+     <h3>Head of Department</h3>
+     <div class="company">PT. Infosys Solusi Terpadu</div>
+     <div class="date">July 2023 – May 2025 · Jakarta</div>
+    </div>
+    <div class="job">
+     <h3>Back End Developer</h3>
+     <div class="company">BTPN Syariah</div>
+     <div class="date">March 2022 – February 2023 · South Jakarta</div>
+     <p>Developed the Tema system for managing employee access approvals, including new members, resignations, promotions, and mutations. Technology: Java Spring Boot, MySQL, and Scrum.</p>
+    </div>
+    <div class="job">
+     <h3>Senior Supervisor Developer</h3>
+     <div class="company">Generali</div>
+     <div class="date">June 2020 – February 2022 · Indonesia</div>
+     <p>Developed the iPension module for managing pension insurance issued through a web-based agency system. Technology: JSP, Java Spring Boot, and MySQL.</p>
+    </div>
+    <div class="job">
+     <h3>Full Stack Engineer</h3>
+     <div class="company">Manulife</div>
+     <div class="date">December 2019 – March 2020 · Jakarta</div>
+     <p>Worked on the EPOS application for customer insurance proposals and applications. Frontend: AngularJS. Backend: Java Spring Boot, Swagger, Oracle, and MongoDB.</p>
+    </div>
+    <div class="job">
+     <h3>Back End Developer</h3>
+     <div class="company">Wirecard</div>
+     <div class="date">July 2019 – October 2019 · Jakarta</div>
+     <p>Developed backend services for an internal web-based documentation system with role-based document access.</p>
+    </div>
+    <div class="job">
+     <h3>Technical Writer</h3>
+     <div class="company">Wirecard</div>
+     <div class="date">January 2018 – June 2019 · Greater Jakarta</div>
+     <p>Prepared technical product documentation covering architecture, technologies, database structures, and screen navigation.</p>
+    </div>
+    <div class="job">
+     <h3>Substitute Teacher</h3>
+     <div class="company">Sekolah Tinggi Ilmu Kesehatan Indonesia Maju</div>
+     <div class="date">June 2017 – December 2018 · Jakarta</div>
+     <p>Taught basic web application design using PHP for information systems courses.</p>
+    </div>
+    <div class="job">
+     <h3>Assistant Manager</h3>
+     <div class="company">PT Mitra Transaksi Indonesia</div>
+     <div class="date">October 2017 – November 2017 · Greater Jakarta</div>
+     <p>Managed software supporting EDC machine sales and maintenance operations, including KPI management.</p>
+    </div>
+    <div class="job">
+     <h3>IT System Developer</h3>
+     <div class="company">PT Bank Sinarmas</div>
+     <div class="date">August 2016 – August 2017 · Jakarta</div>
+     <p>Developed backend systems connecting banking channels such as ATM, teller, internet banking, and mobile banking to billers or core banking systems.</p>
+    </div>
+    <div class="job">
+     <h3>Intern</h3>
+     <div class="company">PT Djarum</div>
+     <div class="date">March 2015 – February 2016</div>
+     <p>Worked on HRIS applications: E-Manpower Planning for employee needs and E-Premium for employee premium management.</p>
+    </div>
+    <div class="job">
+     <h3>Contract Trainer</h3>
+     <div class="company">Kumon</div>
+     <div class="date">August 2014 – November 2014 · Jakarta</div>
+     <p>Taught English courses for elementary-level students.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section id="skills">
+  <div class="wrap">
+   <div class="section-head">
+    <div class="eyebrow">03 / Expertise</div>
+    <h2>Skills & capabilities.</h2>
+    <p>A blend of financial domain knowledge, software engineering, and delivery practices.</p>
+   </div>
+   <div class="skills">
+    <span class="chip">Software Solution</span>
+    <span class="chip">Software Engineering</span>
+    <span class="chip">Backend Development</span>
+    <span class="chip">Frontend Development</span>
+    <span class="chip">Java</span>
+    <span class="chip">Spring Boot</span>
+    <span class="chip">AngularJS</span>
+    <span class="chip">JSP</span>
+    <span class="chip">PHP</span>
+    <span class="chip">MySQL</span>
+    <span class="chip">Oracle</span>
+    <span class="chip">MongoDB</span>
+    <span class="chip">Swagger</span>
+    <span class="chip">Banking Systems</span>
+    <span class="chip">Payment Gateway</span>
+    <span class="chip">SDLC</span>
+    <span class="chip">Scrum</span>
+    <span class="chip">Waterfall</span>
+    <span class="chip">Technical Documentation</span>
+    <span class="chip">System Design</span>
+   </div>
+  </div>
+ </section>
+ <section id="education">
+  <div class="wrap">
+   <div class="section-head">
+    <div class="eyebrow">04 / Education</div>
+    <h2>Education & certification.</h2>
+   </div>
+   <div class="two-col">
+    <article class="info-card">
+     <h3>Bachelor of Technology – Information Technology</h3>
+     <p>Universitas Bina Nusantara (BINUS University)</p>
+     <div class="meta">2012 – 2016</div>
+    </article>
+    <article class="info-card">
+     <h3>EF SET English Certificate</h3>
+     <p>EF English First</p>
+     <div class="meta">Issued November 2022</div>
+    </article>
+   </div>
+  </div>
+ </section>
+ <section id="repositories">
+  <div class="wrap">
+   <div class="section-head">
+    <div class="eyebrow">05 / Repositories</div>
+    <h2>Git Repositories.</h2>
+    <p>Let see what i built.</p>
+   </div>
+   <div class="two-col">
+    <article class="info-card">
+     <h3>Angular Template</h3>
+     <div class="meta">https://gitlab.com/back-office-angular/back-office.git</div>
+    </article>
+    <article class="info-card">
+     <h3>Java Spring Boot x PostgreSQL Template</h3>
+     <div class="meta">https://github.com/deoanantyo/customer.git</div>
+    </article>
+    <article class="info-card">
+     <h3>Wirewiki Project</h3>
+     <div class="meta">https://gitlab.com/wirewiki-backend/backend-front-office-system.git</div>
+    </article>
+    <article class="info-card">
+     <h3>Simulator Mock</h3>
+     <div class="meta">https://gitlab.com/ryan-test/simulator-mock.git</div>
+    </article>
+   </div>
+  </div>
+ </section>
+ <section id="contact">
+  <div class="wrap">
+   <div class="contact">
+    <div>
+     <div class="eyebrow">06 / Contact</div>
+     <h2>Let's connect.</h2>
+     <p>Have a project, opportunity, or idea to discuss? Feel free to reach out.</p>
+    </div>
+    <div class="actions">
+     <a class="btn primary" href="mailto:deoanantyo@gmail.com">Email Ryan ↗</a>
+     <a class="btn" href="https://www.linkedin.com/in/ryan-deoanantyo-75109a146/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+   </div>
+  </div>
+ </section>
 </main>
-<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Ryan Deo Anantyo. All rights reserved.</span><span>Designed as a professional personal portfolio.</span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+<footer>
+ <div class="wrap footer-inner">
+  <span>© <span id="year"></span> Ryan Deo Anantyo. All rights reserved. </span>
+  <span>Designed as a professional personal portfolio.</span>
+ </div>
+</footer>
+<script>
+ document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
